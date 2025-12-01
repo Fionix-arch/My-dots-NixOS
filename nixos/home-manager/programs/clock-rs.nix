@@ -1,0 +1,23 @@
+{ pkgs, ... }: 
+
+{
+  programs.clock-rs = {
+    enable = true;
+    settings = {
+      general = {
+        color = "magenta";
+        blink = true;
+        bold = true;
+      };
+      position = {
+        horizontal = "center";
+        vertical = "center";
+      };
+      date = {
+        fmt = "%A, %B %d, %Y";
+        use_12h = true;
+        hide_seconds = true;
+      };
+    };
+  };
+}
