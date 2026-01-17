@@ -1,0 +1,72 @@
+@import url("../../.cache/wal/colors-waybar.css");
+
+/* полупрозрачный фон поверх всего */
+window {
+    background-color: alpha(@background, 0.35);
+}
+
+/* корневой контейнер (если у тебя в layout другое имя, поменяй #outer-box) */
+#outer-box {
+    background-color: transparent;
+    padding: 40px;
+}
+
+/* базовый вид кнопок */
+button {
+    font-family: "CodeNewRoman Nerd Font Mono";
+
+    min-width: 90px;
+    min-height: 90px;
+
+    margin: 12px;
+    padding: 0;
+
+    border-radius: 10px;
+
+    /* цвет из pywal */
+    background-color: @color9;
+    color: @foreground;
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 40%;
+
+    box-shadow: 0 0 10px alpha(@background, 0.9);
+}
+
+/* hover / focus — другой цвет из pywal */
+button:focus,
+button:hover {
+    background-color: @color5;
+    color: #000000;
+}
+
+button label {
+  color: transparent;
+}
+
+/* иконки — файлы лежат рядом со style.css в ~/.config/wlogout */
+#lock {
+    background-image: image(url("lock.png"));
+}
+
+#shutdown {
+    background-image: image(url("power.png"));
+}
+
+#logout {
+    background-image: image(url("logout.png"));
+}
+
+#reboot {
+    background-image: image(url("restart.png"));
+}
+
+#sleep {
+    background-image: image(url("sleep.png"));
+}
+
+#pause {
+    background-image: image(url("pause.png"));
+}
+
