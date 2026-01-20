@@ -16,4 +16,8 @@ vim.opt.rtp:prepend(lazypath)
 require("lazy").setup({
    require 'plugins.plugins.oil',
    require 'plugins.plugins.treesitter',
+   require 'plugins.plugins.lsp',
+   require 'plugins.plugins.cmp',
+   require 'plugins.themes.tokyonight',
+   require 'plugins.plugins.db_ui',
 })
