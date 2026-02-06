@@ -31,8 +31,14 @@ return {
           },
         },
       })
+      vim.lsp.config("clangd", {
+  capabilities = capabilities,
+  cmd = { "clangd", "--background-index" },
+  filetypes = { "c", "cpp", "objc", "objcpp" },
+})
 
-      vim.lsp.enable({ "basedpyright"})
+
+      vim.lsp.enable({ "basedpyright", "clangd"})
     end,
   },
 }
